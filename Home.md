@@ -3,4 +3,4 @@
 Hola Mundo
 
 ### Para mayor información
-Escribir aquí
+[Escribir aquí](https://github.com/eddepaz/avengers/wiki/Contacto)
